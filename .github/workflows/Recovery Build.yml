@@ -14,33 +14,33 @@ on:
       DEVICE_TREE_URL:
         description: 'DEVICE_TREE_URL'
         required: true
-        default: 'PLACEHOLDER'
+        default: 'https://github.com/im20tvfi/android_device_samsung_m14x'
       DEVICE_TREE_BRANCH:
         description: 'DEVICE_TREE_BRANCH'
         required: true
-        default: 'PLACEHOLDER'
+        default: 'android-12.1'
       DEVICE_PATH:
         description: 'DEVICE_PATH'
         required: true
-        default: 'PLACEHOLDER'
+        default: 'device/samsung/m14x'
       DEVICE_NAME:
         description: 'DEVICE_NAME'
         required: true
-        default: 'PLACEHOLDER'
+        default: 'm14x'
       MAKEFILE_NAME:
         description: 'MAKEFILE_NAME'
-        required: true
+        required: false
         default: 'PLACEHOLDER'
       BUILD_TARGET:
         description: 'BUILD_TARGET'
         required: true
-        default: 'PLACEHOLDER'
+        default: 'recovery'
       USER_NAME:
         description: 'Git Username'
         required: true
-        default: 'PLACEHOLDER'
+        default: 'im20tvfi'
       USER_EMAIL:
-        description: 'Git Email'
+        description: 'im20fitv@gmail.com'
         required: true
         default: 'PLACEHOLDER'
 
